@@ -53,3 +53,7 @@ The backup and restore test is scripted in [`scripts/neon-canyon-backup.ps1`](sc
 ## Framework text
 
 Controls refer to SOC 2, NIST and PCI DSS requirements by number and describe them in original wording. The AICPA's Trust Services Criteria text is not included.
+
+## What I learned 
+
+This project initially seemed daunting, primarily because the tools I had to invest in were, initially speaking, completely alien to my background before I started with development. CISO Assistant proved to be the largest repository of experience that added to my professional development during my work. On average, I spent about two hours worth of time on video tutorials to gain a foundational understanding of how to navigate the options, properly add evidence to the database, and decide which controls were satisfactory based on the data tied to the evidence. 
