@@ -56,4 +56,6 @@ Controls refer to SOC 2, NIST and PCI DSS requirements by number and describe th
 
 ## What I learned 
 
-This project initially seemed daunting, primarily because the tools I had to invest in were, initially speaking, completely alien to my background before I started with development. CISO Assistant proved to be the largest repository of experience that added to my professional development during my work. On average, I spent about two hours worth of time on video tutorials to gain a foundational understanding of how to navigate the options, properly add evidence to the database, and decide which controls were satisfactory based on the data tied to the evidence. 
+This project seemed daunting at first, because most of the tools were completely new to me. I learned the most from CISO Assistant. I used video tutorials to build a foundation, then learned by doing: navigating the platform, linking evidence to controls, and deciding whether that evidence was enough to call a control satisfactory.
+
+The biggest lesson was that having evidence isn't the same as having a working control. My first access review found three people with access they shouldn't have had. It also had a flaw of its own, because the reviewer had approved her own access. Correcting that taught me to question the evidence, not just collect it. 
