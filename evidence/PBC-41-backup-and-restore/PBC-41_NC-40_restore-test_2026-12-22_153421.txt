@@ -1,0 +1,23 @@
+﻿NEON CANYON FINANCIAL - RESTORE TEST RECORD   (LAB SAMPLE - fictional company)
+Control: NC-40 Backups and restore testing    Evidence request: PBC-41    SOC 2: A1.2, CC7.5
+
+System:            CISO Assistant (GRC platform) - SQLite database
+Operator:          nc-admin (lab operator)
+Backup started:    2026-12-22 15:34:21 Pacific
+Backup finished:   2026-12-22 15:34:48 Pacific
+Backup file:       NeonCanyon-Backups\ciso-assistant_2026-12-22_153421.sqlite3
+Size:              212692992 bytes
+SHA-256:           92DFCF01F3A874EF5AAE29DC908495DE13302D12AA8AD2A4BC4A541D5F438988
+
+Restore method:    Backup copied into a fresh, isolated container (no network), opened with SQLite
+Restore started:   2026-12-22 15:35:11 Pacific
+Restore finished:  2026-12-22 15:35:13 Pacific
+
+Check                               Live      Restored
+Integrity check                     -         ok
+Applied controls                    41        41
+Evidence records                    15        15
+Audits (compliance assessments)     1         1
+Requirement assessments             375       375
+
+RESULT:            PASS

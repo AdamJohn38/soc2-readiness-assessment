@@ -1,0 +1,2 @@
+"BackupStarted","BackupFinished","TimeZone","Operator","Source","BackupFile","SizeBytes","SHA256","RestoreIntegrity","AppliedControls_LiveVsRestore","Evidence_LiveVsRestore","ReqAssessments_LiveVsRestore","Result"
+"2026-12-22 13:30:59","2026-12-22 13:31:26","Pacific (America/Los_Angeles)","nc-admin (lab operator)","ciso-assistant-community\db\ciso-assistant.sqlite3","NeonCanyon-Backups\ciso-assistant_2026-12-22_133059.sqlite3","212635648","69B62E54A450490D5C7D5C3F6CE08D3A664567690A6A8CA4968AF41E69DBE296","ok","41 / 41","8 / 8","375 / 375","PASS"

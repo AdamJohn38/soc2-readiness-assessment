@@ -1,0 +1,10 @@
+Username,Name,Title,Department,Course,AssignedReason,AssignedDate,DueDate,Status,CompletedDate,QuizScore,PolicyAcknowledged,RecordSource
+mdelgado,Maria Delgado,VP of Security,Security,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,Completed,2026-12-21,100,Yes,Lab sample - fictional company - manually created
+jwhitfield,James Whitfield,Infrastructure Lead,Engineering,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,Completed,2026-12-22,90,Yes,Lab sample - fictional company - manually created
+praman,Priya Raman,Software Engineer,Engineering,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,In progress,,,No,Lab sample - fictional company - manually created
+dolsen,Derek Olsen,Software Engineer,Engineering,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,Completed,2026-12-22,90,Yes,Lab sample - fictional company - manually created
+tbrooks,Tasha Brooks,Underwriting Analyst,Operations,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,Completed,2026-12-21,80,Yes,Lab sample - fictional company - manually created
+lnavarro,Luis Navarro,Customer Support Rep,Support,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,Completed,2026-12-22,80,Yes,Lab sample - fictional company - manually created
+kmarsh,Kevin Marsh,Compliance Analyst,Compliance,Security Awareness 2026,Annual refresher,2026-12-21,2027-01-20,Completed,2026-12-21,100,Yes,Lab sample - fictional company - manually created
+tbrooks,Tasha Brooks,Underwriting Analyst,Operations,Spotting Phishing,Follow-up: clicked in 2026-12 simulation,2026-12-22,2027-01-05,Assigned,,,No,Lab sample - fictional company - manually created
+lnavarro,Luis Navarro,Customer Support Rep,Support,Spotting Phishing,Follow-up: clicked in 2026-12 simulation,2026-12-22,2027-01-05,Assigned,,,No,Lab sample - fictional company - manually created
